@@ -130,36 +130,6 @@
     <img id="lightboxImage" src="" alt="">
 </div>
 
-<script>
-(function () {
-    const lightbox = document.getElementById('imageLightbox');
-    const lightboxImage = document.getElementById('lightboxImage');
-    const closeButton = document.getElementById('lightboxClose');
-
-    function closeLightbox() {
-        lightbox.classList.remove('is-open');
-        lightboxImage.src = '';
-        document.body.style.overflow = '';
-    }
-
-    document.querySelectorAll('.zoom-image').forEach(function (button) {
-        button.addEventListener('click', function () {
-            lightboxImage.src = button.dataset.image;
-            lightboxImage.alt = button.dataset.alt || '';
-            lightbox.classList.add('is-open');
-            document.body.style.overflow = 'hidden';
-            closeButton.focus();
-        });
-    });
-
-    closeButton.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', function (event) {
-        if (event.target === lightbox) closeLightbox();
-    });
-    document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape') closeLightbox();
-    });
-})();
-</script>
+<script src="pieces.js"></script>
 </body>
 </html>
