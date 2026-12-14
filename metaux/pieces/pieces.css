@@ -1,19 +1,28 @@
 <style>
         /* Styles propres à cette fiche, en complément de style.css */
+
         .coin-gallery {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 18px;
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
             margin-top: 16px;
+            width: 100%;
         }
+        
         .coin-photo {
+            flex: 1;
+            min-width: 0;
             margin: 0;
-            padding: 14px;
-            border: 1px solid rgba(148, 163, 184, .20);
-            border-radius: 14px;
-            background: rgba(15, 23, 42, .42);
-            text-align: center;
+            padding: 8px;
         }
+        
+        .coin-photo img {
+            width: 100%;
+            max-width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+        }
+
         .coin-photo button {
             display: block;
             width: 100%;
@@ -22,14 +31,7 @@
             background: transparent;
             cursor: zoom-in;
         }
-        .coin-photo img {
-            display: block;
-            width: 100%;
-            max-width: 330px;
-            aspect-ratio: 1 / 1;
-            object-fit: contain;
-            margin: 0 auto;
-        }
+        
         .coin-photo figcaption {
             margin-top: 10px;
             color: #94a3b8;
