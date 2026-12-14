@@ -1,1 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fiche descriptive de la pièce d'argent GOLD AVENUE de 1 once.">
+    <title>Pièce Argent GOLD AVENUE – 1 oz</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Styles propres à cette fiche, en complément de style.css */
+        .coin-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 16px;
+        }
+        .coin-photo {
+            margin: 0;
+            padding: 14px;
+            border: 1px solid rgba(148, 163, 184, .20);
+            border-radius: 14px;
+            background: rgba(15, 23, 42, .42);
+            text-align: center;
+        }
+        .coin-photo button {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: 0;
+            background: transparent;
+            cursor: zoom-in;
+        }
+        .coin-photo img {
+            display: block;
+            width: 100%;
+            max-width: 330px;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            margin: 0 auto;
+        }
+        .coin-photo figcaption {
+            margin-top: 10px;
+            color: #94a3b8;
+            font-size: .9rem;
+        }
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .spec-item {
+            padding: 12px;
+            border-radius: 10px;
+            background: rgba(148, 163, 184, .08);
+            min-width: 0;
+        }
+        .spec-item small {
+            display: block;
+            color: #94a3b8;
+            margin-bottom: 4px;
+        }
+        .spec-item strong {
+            color: #e2e8f0;
+            overflow-wrap: anywhere;
+        }
+        .detail-list p { margin-bottom: 12px; }
+        .detail-list strong { color: #e2e8f0; }
+        .note { color: #94a3b8; font-size: .9rem; }
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: rgba(2, 6, 23, .94);
+        }
+        .lightbox.is-open { display: flex; }
+        .lightbox img {
+            max-width: min(92vw, 900px);
+            max-height: 88vh;
+            object-fit: contain;
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 18px;
+            right: 22px;
+            border: 1px solid rgba(255,255,255,.35);
+            border-radius: 999px;
+            padding: 8px 13px;
+            color: #fff;
+            background: #1e293b;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        @media (max-width: 640px) {
+            .coin-gallery { grid-template-columns: 1fr; gap: 12px; }
+            .coin-photo img { max-width: 280px; }
+            .spec-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .spec-item { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
 
+    <!-- HEADER -->
+    <div class="header">
+        <div class="header-left">
+            <h2>🥈 Pièce Argent GOLD AVENUE</h2>
+            <small>Pièce d’investissement · 1 once troy · Argent fin 999,0</small>
+        </div>
+        <div class="header-right">
+            <a href="../index.html" class="badge">← Retour</a>
+        </div>
+    </div>
+
+    <!-- IDENTIFICATION ET PHOTOGRAPHIES -->
+    <div class="card highlight">
+        <small style="color:#38bdf8;">Fiche descriptive · Métaux physiques</small>
+        <h2 style="margin-top:6px;">GOLD AVENUE – 1 oz Silver</h2>
+        <div style="color:#94a3b8;">Producteur : GOLD AVENUE · Fabrication : 9Fine Mint</div>
+
+        <div class="coin-gallery">
+            <figure class="coin-photo">
+                <button type="button" class="zoom-image"
+                        data-image="../images/pieces/gav-avers.webp"
+                        data-alt="Avers de la pièce d'argent GOLD AVENUE de 1 once, avec le lion emblématique">
+                    <img src="../images/pieces/gav-avers.webp"
+                         alt="Avers – emblème GOLD AVENUE avec le lion central"
+                         loading="eager">
+                </button>
+                <figcaption>Avers · Emblème GOLD AVENUE</figcaption>
+            </figure>
+
+            <figure class="coin-photo">
+                <button type="button" class="zoom-image"
+                        data-image="../images/pieces/gav-revers.webp"
+                        data-alt="Revers de la pièce d'argent GOLD AVENUE de 1 once, avec les inscriptions 1 one, Troy Ounce et 999 Fine Silver">
+                    <img src="../images/pieces/gav-revers.webp"
+                         alt="Revers – inscriptions 1 one, Troy Ounce et 999 Fine Silver"
+                         loading="eager">
+                </button>
+                <figcaption>Revers · Poids et pureté</figcaption>
+            </figure>
+        </div>
+        <p class="note" style="text-align:center; margin-top:12px;">
+            Cliquer sur une photographie pour l’agrandir.
+        </p>
+    </div>
+
+    <!-- DÉTAILS DU PRODUIT -->
+    <div class="card">
+        <h3 style="color:#38bdf8;">🔎 Détails du produit</h3>
+        <div class="detail-list">
+            <p><strong>Poids :</strong> 1 once troy.</p>
+            <p><strong>Pureté :</strong> Argent pur 999,0.</p>
+            <p><strong>Avers :</strong> Représente le logo GOLD AVENUE, un lion au centre d’un motif solaire rayonnant, entouré de l’inscription répétée « GOLD AVENUE » et d’étoiles décoratives.</p>
+            <p><strong>Revers :</strong> Présente un grand « 1 » accompagné du mot « one », ainsi que les inscriptions « TROY OUNCE » et « 999 FINE SILVER », le tout entouré de l’inscription « GOLD AVENUE » et d’étoiles décoratives.</p>
+            <p><strong>Emballage :</strong> Livré dans un emballage protecteur afin de préserver son état.</p>
+            <p><strong>Certifications et garanties :</strong> Fabriquée par 9Fine Mint, avec un poids garanti de 1 once troy et une pureté d’argent de 999,0.</p>
+            <p><strong>Caractéristiques uniques :</strong> Premier produit en métaux précieux à porter la marque GOLD AVENUE, cette pièce d’argent arbore leur lion emblématique et offre un prix compétitif pour une pièce d’une once.</p>
+        </div>
+    </div>
+
+    <!-- POURQUOI INVESTIR -->
+    <div class="card">
+        <h3 style="color:#38bdf8;">🧭 Pourquoi investir dans une pièce d'argent GOLD AVENUE de 1 once ?</h3>
+        <p>
+            La pièce d'argent GOLD AVENUE de 1 once constitue une solution accessible
+            pour investir dans l’argent physique.
+        </p>
+        <p>
+            Premier produit de leur gamme exclusive, elle se distingue par son lion
+            emblématique, sa pureté de 999,0 et son prix compétitif pour un format d’une once.
+        </p>
+        <p>
+            Tous les produits tels que les pièces d'argent achetés et conservés chez
+            GOLD AVENUE bénéficient d’une exonération de TVA grâce à leur solution de
+            stockage hors TVA unique.
+        </p>
+        <p>
+            Se faire livrer est possible ; le taux de TVA applicable du pays de livraison
+            s’appliquera (Belgique : 21 %).
+        </p>
+        <p class="note">
+            Information fiscale reproduite d’après les éléments descriptifs fournis pour cette fiche.
+        </p>
+    </div>
+
+    <!-- SPÉCIFICATIONS -->
+    <div class="card">
+        <h3 style="color:#38bdf8;">📐 Spécifications</h3>
+        <div class="spec-grid">
+            <div class="spec-item"><small>Référence produit</small><strong>ZAGF001500PV</strong></div>
+            <div class="spec-item"><small>Année</small><strong>—</strong></div>
+            <div class="spec-item"><small>Producteur</small><strong>GOLD AVENUE</strong></div>
+            <div class="spec-item"><small>Épaisseur</small><strong>3,2 mm</strong></div>
+            <div class="spec-item"><small>Pureté</small><strong>0,999</strong></div>
+            <div class="spec-item"><small>Poids total</small><strong>31,1 g</strong></div>
+            <div class="spec-item"><small>Poids en once</small><strong>1 oz</strong></div>
+            <div class="spec-item"><small>Diamètre</small><strong>39,3 mm</strong></div>
+        </div>
+    </div>
+
+    <!-- POSITIONNEMENT -->
+    <div class="card">
+        <h3 style="color:#38bdf8;">⚖️ Place dans le patrimoine physique</h3>
+        <p>
+            Cette fiche décrit le modèle de pièce GOLD AVENUE de 1 once.
+            Elle est indépendante du nombre de pièces effectivement détenues :
+            la quantité et le poids total restent suivis dans le tableau patrimonial.
+        </p>
+    </div>
+
+</div>
+
+<!-- AGRANDISSEMENT DES PHOTOGRAPHIES -->
+<div class="lightbox" id="imageLightbox" role="dialog" aria-modal="true"
+     aria-label="Photographie agrandie de la pièce">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fermer">✕</button>
+    <img id="lightboxImage" src="" alt="">
+</div>
+
+<script>
+(function () {
+    const lightbox = document.getElementById('imageLightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const closeButton = document.getElementById('lightboxClose');
+
+    function closeLightbox() {
+        lightbox.classList.remove('is-open');
+        lightboxImage.src = '';
+        document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.zoom-image').forEach(function (button) {
+        button.addEventListener('click', function () {
+            lightboxImage.src = button.dataset.image;
+            lightboxImage.alt = button.dataset.alt || '';
+            lightbox.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+            closeButton.focus();
+        });
+    });
+
+    closeButton.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', function (event) {
+        if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeLightbox();
+    });
+})();
+</script>
+</body>
+</html>
