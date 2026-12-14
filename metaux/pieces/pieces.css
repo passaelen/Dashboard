@@ -1,32 +1,42 @@
 <style>
         /* Styles propres à cette fiche, en complément de style.css */
 
-      .coin-gallery {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            width: 100%;
-        }
-        
-        .coin-photo {
-            width: 100%;
-            min-width: 0;
-            padding: 6px;
-            box-sizing: border-box;
-        }
-        
-        .coin-photo button {
-            width: 100%;
-        }
-        
-        .coin-photo img {
-            width: 100%;
-            max-width: 160px;
-            height: auto;
-            aspect-ratio: 1 / 1;
-            object-fit: contain;
-            margin: auto;
-        }
+    .coin-gallery {
+                    display: grid;
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 10px;
+                    width: 100%;
+                    align-items: start;
+                }
+                
+                .coin-photo {
+                    width: 100%;
+                    min-width: 0;
+                    margin: 0;
+                    padding: 6px;
+                    box-sizing: border-box;
+                }
+                
+                .coin-photo button {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 100%;
+                    padding: 8px;
+                    box-sizing: border-box;
+                }
+                
+                .coin-photo img {
+                    display: block;
+                    width: 100%;
+                    max-width: 160px;
+                    height: auto;
+                    aspect-ratio: 1 / 1;
+                    object-fit: contain;
+                    margin: auto;
+                }
+                        
+      
                 
        
         
@@ -88,33 +98,23 @@
         }
 
 
-  @media (max-width: 640px) {
-    .coin-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px;
-    }
-
-    .coin-photo {
-        padding: 6px;
-        min-width: 0;
-    }
-
-    .coin-photo img {
-        max-width: 160px;
-    }
-
-    .coin-photo figcaption {
-        font-size: 0.7rem;
-    }
-
-    .spec-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 8px;
-    }
-
-    .spec-item {
-        padding: 10px;
-    }
-}
+ @media (max-width: 640px) {
+            .coin-gallery {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 8px;
+            }
+        
+            .coin-photo {
+                padding: 4px;
+            }
+        
+            .coin-photo img {
+                max-width: 120px;
+            }
+        
+            .coin-photo figcaption {
+                font-size: 0.7rem;
+            }
+        }
 
     </style>
