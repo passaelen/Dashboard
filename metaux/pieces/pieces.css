@@ -1,7 +1,13 @@
 
         /* Styles propres à cette fiche, en complément de style.css */
 
-    .coin-gallery {
+        .coin-photo,
+        .coin-photo button,
+        .coin-photo img {
+            background: transparent !important;
+                }
+
+         .coin-gallery {
                     display: grid;
                     grid-template-columns: repeat(2, minmax(0, 1fr));
                     gap: 10px;
