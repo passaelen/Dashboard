@@ -1601,3 +1601,30 @@ body.focus-mode #chart-10j{height:75vh !important;}
     font-weight: bold;
     font-size: 11px;
 }
+
+/* ===== LIENS GLOBAUX ===== */
+
+a:link,
+a:visited {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+/* Survol */
+a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+/* Clic */
+a:active {
+    color: #0ea5e9;
+}
+
+/* Accessibilité clavier */
+a:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
