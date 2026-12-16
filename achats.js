@@ -76,7 +76,7 @@ const metaux = [
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 50.00, label: "L. Pamp"},
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 50.00, label: "L. 10g. Pamp"},
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 40.00, label: "L. 5g. Pamp"},
-     {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 11.61, label: "P. Nap. 40 Fr."},
+     {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 10.45, label: "P. Nap. 40 Fr."},
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 10.00, label: "L. 2.5g. Pamp"},
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 4.00, label: "L. 1g. Pamp"},
      {date: "29/03/2020", type: "OR", loc: "Suisse", tot: 0.0, poids: 2.00, label: "L. 1g. Umicore"},
