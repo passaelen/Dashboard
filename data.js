@@ -2,11 +2,11 @@ const DATA = {
   portfolio: {
     or_suisse_g: 338.68,
     or_belgique_g: 130.62,
-    argent_g: 6715.38,
+    argent_g: 6746.48,
 
     or_suisse_cost: 19722.90,
     or_belgique_cost: 8467.05,
-    argent_cost: 4579.14
+    argent_cost: 4623.52
   },
 
   etf: {
