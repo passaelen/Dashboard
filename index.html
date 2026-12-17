@@ -222,6 +222,7 @@
         <button class="tf" data-days="30">30J</button>
         <button class="tf" data-days="90">90J</button>
         <button class="tf" data-days="180">180J</button>
+        <button class="tf" data-days="365">1A</button>
     </div>
 </div>
 
@@ -2503,7 +2504,9 @@ labelE.innerHTML = `
 
             const title = document.getElementById("chart-title");
             if (title) {
-                title.innerText = `Évolution ${state.timeframe} jours`;
+                title.innerText = state.timeframe === 365
+                    ? "Évolution sur 1 an"
+                    : `Évolution ${state.timeframe} jours`;
             }
 
             renderChart();
