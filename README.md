@@ -184,6 +184,7 @@ Périodes disponibles
 - 30 jours.
 - 90 jours.
 - 180 jours.
+- 1 An.
 
 Fonctionnalités
 
